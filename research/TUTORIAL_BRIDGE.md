@@ -180,6 +180,21 @@ and vanishing fractional depletion. It is a sufficient controlled window,
 not the whole undepleted regime. The last row follows because purity
 vanishes, bounding the overlap with every pure state.
 
+## 5. Extract entanglement without reading the pump
+
+When the width of the pair-count distribution exceeds the coherence scale,
+recording the exact pair number would destroy the coherence of interest.
+Instead, the two receivers project onto photon-number bins with width of
+order $`\alpha`$. They agree on the bin because the signal and idler number
+difference is zero. Within a bin, the pump coherent-state overlap sets the
+singlet fraction. The [all-bin protocol](SIGNAL_IDLER_ENTANGLEMENT.md) gives
+the exact limiting fraction and shows that no local protocol can attain a
+larger order of dimension at fixed fidelity.
+
+The [30 milestones](MILESTONES.md) connect the review's optical mechanisms to
+the state approximation and explain the additional quantum-information
+ingredients through this model.
+
 ## Worked crossover: $`\lambda=1/2`$
 
 Choose $`r=\tfrac12\log(1+4\alpha)`$ and let $`\alpha`$ grow. The

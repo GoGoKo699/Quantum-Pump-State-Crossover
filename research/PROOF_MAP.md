@@ -19,6 +19,8 @@ selected review. This table locates the complete proofs.
 | Count accuracy with distance one from every pure state | [Validity window, Section 4](VALIDITY_WINDOW.md) |
 | Growing-window single-Gaussian separation and quadrature scale | [Validity window, Section 4](VALIDITY_WINDOW.md) |
 | Explicit growing sequence and pump/output second-Renyi entropy | [Validity window, Section 5](VALIDITY_WINDOW.md) |
+| Fixed-error one-copy extraction and a converse including heralded attempts | [Signal–idler entanglement](SIGNAL_IDLER_ENTANGLEMENT.md#one-copy-extraction-using-all-number-bins) |
+| Exact iid distillable-entanglement formula and its logarithmic rate | [Signal–idler entanglement](SIGNAL_IDLER_ENTANGLEMENT.md#entanglement-distilled-from-many-copies) |
 | Exact 2019 phase-mixture dictionary and its approximation domain | [Phase-mixture comparison](SOURCE_REVIEW.md) |
 
 [Sources and attribution](SOURCES.md) distinguish the inherited framework

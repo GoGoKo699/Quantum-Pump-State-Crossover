@@ -15,6 +15,8 @@ Domain: quantum optics, nondegenerate parametric down-conversion, quantized cohe
 - When is nominal pure-state accuracy equivalent to generating o(sqrt(N)) pairs?
 - Can accurate counts coexist with trace distance approaching one from every pure state?
 - How do bounded quadrature statistics separate a state from each Gaussian state while it remains close to the convex Gaussian hull?
+- How large a maximally entangled signal–idler register can be recovered from one pair with no pump access?
+- What is the iid distillation rate when the count distribution grows beyond the coherence width?
 - What is the first fixed-purity-loss timescale, and why can a short-time polynomial fail to predict it asymptotically?
 
 Useful search phrases: "quantum pump state crossover"; "undepleted coherent pump state validity"; "parametric approximation correct photon counts wrong quantum state"; "nondegenerate down conversion Gaussian interaction frame"; "quantum pump phase mixture trace distance"; "pump purity logarithmic onset"; "pair number square root pump photons".
@@ -57,11 +59,20 @@ across pump versus the joint output. The homodyne signature
 requires an external phase reference and a shrinking physical resolution;
 total-number-conserving measurements retain asymptotically correct statistics.
 
+Local coarse photon-number binning preserves coherence within each bin
+and gives deterministic fixed-error entangled rank Theta(sqrt(N)) in
+the growing-crossover window. A separable comparison gives the matching
+LOCC upper order. The iid rate is (log2 N)/2 + O(1) if the explicit state
+error times log(alpha) tends to zero. These results assume local control of
+number-level coherence and no pump access.
+
 ## Read by purpose
 
 - [Overview](https://raw.githubusercontent.com/GoGoKo699/Quantum-Pump-State-Crossover/main/README.md): physical question, result table, figure, and reading route.
 - [Tutorial bridge](https://raw.githubusercontent.com/GoGoKo699/Quantum-Pump-State-Crossover/main/research/TUTORIAL_BRIDGE.md): single-source preparation, model dictionary, four-step derivation, worked example, and self-checks.
 - [Model and claims](https://raw.githubusercontent.com/GoGoKo699/Quantum-Pump-State-Crossover/main/research/CLAIMS.md): preparation, limits, comparison classes, and measurements.
+- [Signal–idler distillation](https://raw.githubusercontent.com/GoGoKo699/Quantum-Pump-State-Crossover/main/research/SIGNAL_IDLER_ENTANGLEMENT.md): all-bin protocol, LOCC converse, and iid rate.
+- [30 milestones](https://raw.githubusercontent.com/GoGoKo699/Quantum-Pump-State-Crossover/main/research/MILESTONES.md): progression from the optical anchor to the scientific proof.
 - [Theorem](https://raw.githubusercontent.com/GoGoKo699/Quantum-Pump-State-Crossover/main/research/THEOREM.md): residual generator, finite norm and trace-distance bounds, counts, energy, purity, and quadrature law.
 - [Validity window](https://raw.githubusercontent.com/GoGoKo699/Quantum-Pump-State-Crossover/main/research/VALIDITY_WINDOW.md): varying-parameter criterion, every-pure-state separation, and entropy corollary.
 - [Proof map](https://raw.githubusercontent.com/GoGoKo699/Quantum-Pump-State-Crossover/main/research/PROOF_MAP.md): exact proof dependencies.

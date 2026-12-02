@@ -8,7 +8,7 @@ python scripts/verify.py --output-dir /absolute/path/to/new-results
 ```
 
 The output directory must be new and outside the repository. The verifier
-runs **25 scientific groups and 8 infrastructure tests**, checks local links
+runs **28 scientific groups and 8 infrastructure tests**, checks local links
 and source integrity, and compares all five numerical reports with their
 canonical references.
 
@@ -21,6 +21,14 @@ canonical references.
 | `scripts/check_pilot.py` · `scripts/pump_model.py` | Residual generators, finite-state evolution, conserved-number sectors, and crossover bounds |
 | `scripts/check_proof_review.py` | Continuous-coordinate remainder norms, energy identities, exact first-crossing certificates, source expansions, and phase-mixture formulas |
 | `scripts/check_manuscript_basis.py` | Finite error domination, count identities, source conventions, changing-frequency witnesses, and the growing-parameter sequence |
+
+The supplemental [signal–idler verifier](scripts/check_signal_idler.py)
+diagonalizes complete excitation sectors, checks the number-bin singlet
+fractions and coherent information, and compares the kernel and entropy
+bounds. Its three checks produce a separate result without changing the
+five existing canonical report comparisons. At pump amplitudes 4, 8, and
+16 with bin width equal to the amplitude, the exact-sector singlet fractions
+are approximately 0.98293, 0.98079, and 0.97989.
 
 The analytical proofs establish the infinite-dimensional statements.
 The numerical and symbolic checks verify identities, finite examples, and
@@ -40,7 +48,8 @@ are distinct from the rational interval certificates.
 hash inventory, assertion outcomes, and every canonical report difference.
 The `scientific/` directory contains three reports and their logs;
 `proof_review.json` and `manuscript_basis.json` are compared with the two
-references under `verification/`.
+references under `verification/`. The `signal_idler.json` file records the
+new finite examples and approximation checks.
 
 Strict mode requires byte-identical canonical reports. The explicit option
 `--allow-numeric-report-differences` permits finite numerical changes with

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the unchanged scientific suites and current repository checks.
+"""Run the preserved scientific suites, signal–idler checks, and repository checks.
 
 Strict mode requires canonical report byte identity. Explicit portability mode
 retains finite numerical differences for review; it changes no scientific test.
@@ -173,6 +173,12 @@ def main():
  manuscript_differences=report_differences(manuscript_reference,manuscript)
  manuscript_identical=(manuscript_path.exists() and
                        manuscript_path.read_bytes()==manuscript_reference_path.read_bytes())
+ signal_path=out/'signal_idler.json'
+ with (out/'signal_idler.log').open('xb') as log:
+  signal_run=subprocess.run([sys.executable,str(ROOT/'scripts/check_signal_idler.py'),
+                             '--output',str(signal_path)],
+                            cwd=ROOT,env=env,stdout=log,stderr=subprocess.STDOUT,timeout=120)
+ signal_idler=json.loads(signal_path.read_text()) if signal_path.exists() else {}
  infra_data=json.loads((out/'infrastructure.json').read_text())
  differences=[]
  for suite in science.get('suites',[]):
@@ -182,7 +188,8 @@ def main():
  assertions=(science.get('scientific_assertions_pass') is True and science.get('groups')==15
              and len(science.get('suites',[]))==3 and science.get('source_unchanged') is True
              and review_run.returncode==0 and review.get('status')=='PASS' and review.get('test_groups')==5
-             and manuscript_run.returncode==0 and manuscript.get('status')=='PASS' and manuscript.get('test_groups')==5)
+             and manuscript_run.returncode==0 and manuscript.get('status')=='PASS' and manuscript.get('test_groups')==5
+             and signal_run.returncode==0 and signal_idler.get('status')=='PASS' and signal_idler.get('test_groups')==3)
  identical=(science.get('canonical_reports_byte_identical') is True and review_identical
             and manuscript_identical)
  unchanged=inventory()==before
@@ -197,7 +204,8 @@ def main():
           'index_tree':git_value('write-tree'),'source_sha256':before,'source_files':len(before),
           'source_unchanged':unchanged,'integrity':integrity,'local_links':links,
           'infrastructure_tests':infra_data.get('tests_run'),'infrastructure_pass':infrastructure_pass,
-          'scientific_groups':science.get('groups',0)+review.get('test_groups',0)+manuscript.get('test_groups',0),
+          'scientific_groups':science.get('groups',0)+review.get('test_groups',0)+manuscript.get('test_groups',0)+signal_idler.get('test_groups',0),
+          'signal_idler_groups':signal_idler.get('test_groups'),'signal_idler_returncode':signal_run.returncode,
           'manuscript_basis_groups':manuscript.get('test_groups'),'manuscript_basis_returncode':manuscript_run.returncode,
           'manuscript_basis_reference':'verification/manuscript-basis.json',
           'manuscript_basis_byte_identical':manuscript_identical,
