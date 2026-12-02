@@ -73,7 +73,10 @@ Let $`d`$ annihilate the displaced pump and define
 ```math
 p=d-d^\dagger,\quad T=d+d^\dagger,\quad
 Q=1+n_a+n_b,\quad C=a^\dagger b^\dagger+ab,
-\qquad R=Q+C,\quad L=C-Q,\quad A=a^\dagger b^\dagger-ab.
+```
+
+```math
+R=Q+C,\quad L=C-Q,\quad A=a^\dagger b^\dagger-ab.
 ```
 
 Here $`p`$ is anti-Hermitian. The exact residual generator at gain $`u`$ is
