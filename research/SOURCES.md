@@ -90,6 +90,30 @@ comes from tracing an initially pure quantum pump. The
 preparation difference, the source's sufficient high-gain condition, and
 the purity limit.
 
+## Operational entanglement of the retained modes
+
+- [Devetak and Winter, arXiv:quant-ph/0306078](https://arxiv.org/abs/quant-ph/0306078),
+  give one-way hashing achievability. [Rains, arXiv:quant-ph/0008047](https://arxiv.org/abs/quant-ph/0008047),
+  gives a maximally correlated distillation converse. The
+  [proof here](SIGNAL_IDLER_ENTANGLEMENT.md) uses finite-range hashing and
+  the separable diagonal as a relative entropy test to justify the
+  infinite-dimensional formula for these output states.
+- [Winter, arXiv:1507.07775](https://arxiv.org/abs/1507.07775), gives
+  oscillator entropy continuity bounds. Excitation conservation and the
+  exact energy of the comparison state supply their hypotheses here.
+- [Vintskevich, Grigoriev and Filippov, arXiv:1905.05756v2, Eq. (27)](https://arxiv.org/html/1905.05756v2),
+  calculate negativity for correlated-number states. Their phase-mixture
+  kernel agrees with the reduced comparison family used here. The
+  local bin protocol instead yields a fixed-error rank from one exact
+  signal–idler output pair.
+- [Chinni and Quesada, arXiv:2312.09239v2, Sec. IV](https://arxiv.org/html/2312.09239v2),
+  study purity and entanglement across pump-versus-rest and
+  signal-versus-rest cuts in the same trilinear dynamics.
+  [Xing and Ralph, arXiv:2610.39387v2](https://arxiv.org/abs/2610.39387v2),
+  study observable moments and depletion in the fully quantized
+  model. The operational comparison here uses the two-mode state after
+  discarding the pump and the explicit state error at growing gain.
+
 ## Gaussian interaction frames: Yanagimoto et al. (2022) [GIF / GIF2022]
 
 R. Yanagimoto et al., *Onset of non-Gaussian quantum physics in pulsed

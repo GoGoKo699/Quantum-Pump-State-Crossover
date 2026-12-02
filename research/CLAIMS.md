@@ -109,6 +109,18 @@ mixedness an entanglement diagnostic across **pump versus both outputs**.
 The [growing-window example](VALIDITY_WINDOW.md) also gives the second-Renyi
 entropy for that partition along $`\lambda_\alpha=N^{1/8}`$.
 
+## Signal–idler entanglement
+
+With no pump access and ideal local control of photon-number coherence, a
+deterministic local bin protocol extracts a maximally entangled rank of
+order $`\sqrt N`$ at any fixed target infidelity in the growing-crossover
+window. The matching upper order applies to arbitrary local quantum
+operations and classical communication. When the explicit state error also
+vanishes faster than $`1/\log\alpha`$, the exact iid distillation rate is
+$`\tfrac12\log_2 N+O(1)`$ ebits per prepared pair. The
+[distillation proof](SIGNAL_IDLER_ENTANGLEMENT.md) identifies the role of the
+inaccessible pump and gives the attempt-weighted bound for heralded filters.
+
 ## Measurement scope
 
 Every POVM commuting with total output photon number has asymptotically the

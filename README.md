@@ -14,6 +14,7 @@ tends to one even as fractional pump depletion vanishes.
 |---|---|
 | [Tutorial bridge](research/TUTORIAL_BRIDGE.md) | Learn from one review, translate the notation, and derive the route to this result. |
 | [Theorem](research/THEOREM.md) · [Validity window](research/VALIDITY_WINDOW.md) | Read the state approximation, finite error bounds, and count/state hierarchy. |
+| [Signal–idler distillation](research/SIGNAL_IDLER_ENTANGLEMENT.md) | Recover entanglement using local number bins, and read the one-copy and iid limits. |
 | [Model and claims](research/CLAIMS.md) · [Proof map](research/PROOF_MAP.md) | Check the preparation, limits, measurement scope, and proof dependencies. |
 | [Sources and attribution](research/SOURCES.md) | Connect the model, methods, and controlled dynamical result to the literature. |
 | [Reproducibility](REPRODUCIBILITY.md) · [Figures and data](manuscript/FIGURES.md) | Reproduce the checks and analytical plots. |
@@ -100,6 +101,19 @@ phase reference and physical resolution on a scale $`N^{-1/4}`$ at fixed
 positive $`\lambda`$. The [theorem, Section 7](research/THEOREM.md)
 explains these measurement conditions.
 
+## Entanglement accessible to the signal and idler
+
+With the pump inaccessible, the two receivers can coherently project onto
+matched photon-number bins and keep every outcome. In the growing-crossover
+window, the largest deterministically attainable maximally entangled
+rank at fixed target infidelity is of order $`\sqrt N`$ under local
+operations and classical communication. An arbitrary heralded protocol obeys
+a bound on the success probability times the conditional singlet fraction.
+Along $`\lambda=N^{1/8}`$, the optimal iid distillation rate is
+$`\tfrac12\log_2N+O(1)`$ ebits per prepared pair. The
+[protocol and converses](research/SIGNAL_IDLER_ENTANGLEMENT.md) specify the
+local coherence control used in this comparison.
+
 ## One tutorial, then this result
 
 The selected learning anchor is:
@@ -112,7 +126,9 @@ The selected learning anchor is:
 Read Section II and Boxes 1–3. The [tutorial bridge](research/TUTORIAL_BRIDGE.md)
 connects their Gaussian-frame method to this nondegenerate model, its finite
 norm estimate, and the count/state hierarchy. It includes a notation dictionary,
-a worked crossover, and questions with answers. Standard quantum mechanics,
+a worked crossover, the extraction mechanism, and questions with answers. The
+[30 milestones](research/MILESTONES.md) connect the optical prerequisites
+with the state and entanglement proofs. Standard quantum mechanics,
 bosonic ladder operators, and partial traces are the assumed background.
 
 Gaussian frames, amplified cubic interactions, logarithmic onset scales, and
@@ -131,7 +147,7 @@ python scripts/verify.py --output-dir /absolute/path/to/new-results
 ```
 
 The output directory must be new and outside the repository. The suite checks
-25 scientific groups and 8 infrastructure tests, separating analytical
+28 scientific groups and 8 infrastructure tests, separating analytical
 identities, source integrity, and canonical report comparisons. The full
 infinite-dimensional claims rest on the proofs. [Reproducibility](REPRODUCIBILITY.md)
 explains the evidence and preservation policy.

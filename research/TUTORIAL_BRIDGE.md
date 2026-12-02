@@ -73,7 +73,10 @@ Let $`d`$ annihilate the displaced pump and define
 ```math
 p=d-d^\dagger,\quad T=d+d^\dagger,\quad
 Q=1+n_a+n_b,\quad C=a^\dagger b^\dagger+ab,
-\qquad R=Q+C,\quad L=C-Q,\quad A=a^\dagger b^\dagger-ab.
+```
+
+```math
+R=Q+C,\quad L=C-Q,\quad A=a^\dagger b^\dagger-ab.
 ```
 
 Here $`p`$ is anti-Hermitian. The exact residual generator at gain $`u`$ is
@@ -179,6 +182,21 @@ The [validity-window proof](VALIDITY_WINDOW.md) establishes all three rows
 and vanishing fractional depletion. It is a sufficient controlled window,
 not the whole undepleted regime. The last row follows because purity
 vanishes, bounding the overlap with every pure state.
+
+## 5. Extract entanglement without reading the pump
+
+When the width of the pair-count distribution exceeds the coherence scale,
+recording the exact pair number would destroy the coherence of interest.
+Instead, the two receivers project onto photon-number bins with width of
+order $`\alpha`$. They agree on the bin because the signal and idler number
+difference is zero. Within a bin, the pump coherent-state overlap sets the
+singlet fraction. The [all-bin protocol](SIGNAL_IDLER_ENTANGLEMENT.md) gives
+the exact limiting fraction and shows that no local protocol can attain a
+larger order of dimension at fixed fidelity.
+
+The [30 milestones](MILESTONES.md) connect the review's optical mechanisms to
+the state approximation and explain the additional quantum-information
+ingredients through this model.
 
 ## Worked crossover: $`\lambda=1/2`$
 

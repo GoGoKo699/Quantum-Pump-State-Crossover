@@ -108,7 +108,7 @@ finite bound
 \qquad \mathcal P(\lambda)=\int_0^\infty e^{-z-\lambda^2z^2}dz.
 ```
 
-Let the prescribed purity loss be $`0<\delta<1`$. Suppose $`0<l<u`$ satisfy
+Let the prescribed purity loss be $`0<\delta<1`$. Suppose $`0\lt l\lt u`$ satisfy
 
 **Equation (R1).**
 
